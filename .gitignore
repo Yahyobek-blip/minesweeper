@@ -1,0 +1,21 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Kivy
+.kivy/
+*.kv~ 
